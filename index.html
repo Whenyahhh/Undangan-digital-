@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Wedding of Lidia &amp; Zidan</title>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Jost:wght@300;400;500&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Cinzel:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="lock">
+
+<!-- ============ KONFIGURASI: UBAH DATA DI SINI SAJA ============ -->
+
+<!-- =============================================================== -->
+
+
+
+<div id="cover">
+  <div class="cur l"></div><div class="cur r"></div><div class="val"></div>
+  <div class="cv">
+  <div class="gate"><div class="ph" id="cvPh"></div></div>
+  <p class="date">THE WEDDING OF</p>
+  <h1 id="cvName"></h1>
+  <p class="date" id="cvDate"></p>
+  <div class="guest">Kepada Yth. Bapak/Ibu/Saudara/i<b id="guest">Tamu Undangan</b></div>
+  <button class="btn" id="openBtn">Buka Undangan</button>
+  </div>
+</div>
+
+<main>
+  <!-- HALAMAN 1: video (diatur di config/invitation.js -> video) -->
+  <section class="vid" id="vid">
+    <video id="vidEl" muted playsinline preload="auto"></video>
+    <div class="hint">Geser ke bawah<i></i></div>
+  </section>
+
+  <section class="hero">
+    <p class="wo st s3">The Wedding Of</p>
+    <div class="gate st s1" style="margin-top:22px"><div class="ph" id="heroPh"></div></div>
+    <h1 class="st s2" id="heroName"></h1>
+    <p class="date st s4" id="heroDate"></p>
+  </section>
+
+  <section class="light">
+    <p class="rv" style="font:italic 20px/1.6 var(--serif)" id="quote"></p>
+    <p class="rv sub" style="margin-top:14px" id="quoteSrc"></p>
+  </section>
+
+  <section class="green blush">
+    <h2 class="rv">Mempelai</h2>
+    <p class="sub rv">Maha Suci Allah yang telah menciptakan makhluk-Nya berpasang-pasangan. Semoga ridho-Nya mengiringi pernikahan kami.</p>
+    <div id="couple"></div>
+  </section>
+
+  <section class="sd" id="sd">
+    <div class="sd-in rv">
+      <div class="sd-v"><span>Save the Date</span><i></i></div>
+      <div class="sd-d"><b id="sdDay"></b><u></u><em id="sdMon"></em><u></u><b class="sm" id="sdYear"></b></div>
+    </div>
+    <div class="count rv" id="count"></div>
+  </section>
+
+  <section class="light blush">
+    <h2 class="rv">Acara</h2>
+    <p class="sub rv">Dengan memohon rahmat dan ridho Allah SWT, kami mengundang Anda untuk hadir di acara pernikahan kami.</p>
+    <div id="events"></div>
+    <div id="live"></div>
+  </section>
+
+  <section>
+    <h2 class="rv">Galeri</h2>
+    <p class="sub rv">Setiap momen lebih indah bila dibagi bersamamu.</p>
+    <div class="gal" id="gal"></div>
+  </section>
+
+  <section class="green blush">
+    <h2 class="rv">Kisah Kami</h2>
+    <p class="sub rv">Setiap kisah cinta itu indah, tapi kisah kami yang paling istimewa.</p>
+    <div class="story" id="story"></div>
+  </section>
+
+
+  <div class="finale">
+  <section class="light hadiah">
+    <h2 class="rv">Hadiah</h2>
+    <p class="rv">Doa restu Anda adalah karunia terbesar bagi kami. Bila ingin memberi tanda kasih, Anda dapat mengirimnya melalui rekening atau alamat berikut.</p>
+    <div class="card rv" id="bank"></div>
+    <div class="card rv" id="addr"></div>
+  </section>
+
+
+  <footer>
+    <p class="rv" id="thanks"></p>
+    <h2 id="endName" style="margin-top:28px"></h2>
+  </footer>
+  </div>
+</main>
+
+<button id="music" aria-label="Putar atau jeda musik" aria-pressed="false" title="Musik"><span class="vinyl"><span class="disc"><i class="lbl"></i></span></span><i class="pivot"></i><span class="arm"></span></button>
+
+
+  <script src="config/invitation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
