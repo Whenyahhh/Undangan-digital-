@@ -5,7 +5,7 @@ const C = {
   dateText: '03 . 01 . 2027',
   coverPhoto: 'assets/images/foto-cover.jpeg', 
   heroPhoto: 'assets/images/cover.jpeg',          // URL foto utama (kosongkan = placeholder)
-  video: 'assets/video/intro.mp4',        // HALAMAN 1: path/URL video (mp4, rasio 9:16). Kosongkan = halaman 1 tidak ditampilkan
+  video: 'assets/video/Intro.mp4',        // HALAMAN 1: path/URL video (mp4, rasio 9:16). Kosongkan = halaman 1 tidak ditampilkan
   videoPoster: '',                        // gambar sampul video (opsional, tampil sebelum video jalan)
   videoLoop: true,                        // true = video diulang terus
   saveDatePhoto: 'assets/images/save-the-date.jpeg',                      // foto latar bagian Save the Date (kosongkan = latar maroon polos)
